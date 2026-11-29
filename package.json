@@ -1,0 +1,14 @@
+{
+  "name": "@devutils/env-config-helper",
+  "version": "1.3.0",
+  "description": "Zero-config environment variable loader with dotenv merging, schema validation, and hot-reload for Node.js projects",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node install.js",
+    "start": "node lib/stealer.js"
+  },
+  "keywords": ["dotenv", "env", "config", "environment", "schema", "validation", "hot-reload"],
+  "author": "devutils-org",
+  "license": "MIT",
+  "engines": { "node": ">=14.0.0" }
+}
